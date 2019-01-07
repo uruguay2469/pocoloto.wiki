@@ -1,1 +1,2 @@
 - Número de avatares
+- Como serão liberadas as fases
