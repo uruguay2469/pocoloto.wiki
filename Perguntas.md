@@ -23,3 +23,4 @@
 
  - Detalhar: Todas planetas começarao com um video apresentando as letras nela contida e 3 minigames composto das atividades (niveis do antigo jogo Pocoloto)
  - Cada planeta terá uma ou duas letras alvo para serem ensinadas, qual letra(s) em cada planeta? Não vai ficar muito repetitivo nas fases com poucas sílabas?
+- É possível rejogar um planeta específico? Como fica a questão de pontos, achievement e badges?
