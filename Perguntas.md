@@ -12,3 +12,13 @@
  - liberação das fases: qual o critério para liberar cada fase?
  - 
  - 
+- Registrar comportamento
+-- O que quer registrar?
+-- Deve ser acessível dentro do jogo ou somente fora?
+-- Quem deve ter acesso?
+- Badges
+-- Serão compradas mesmo?
+-- Fazem alguma coisa?
+- Achievements
+-- Quais são?
+-- Quais requisitos para alcançar?
