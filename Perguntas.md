@@ -20,3 +20,5 @@
 - Achievements: Quais são? Quais requisitos para alcançar?
 
  - Funcionamento da "arma"
+
+ - Detalhar: Todas planetas começarao com um video apresentando as letras nela contida e 3 minigames composto das atividades (niveis do antigo jogo Pocoloto)
