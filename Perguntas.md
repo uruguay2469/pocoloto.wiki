@@ -1,2 +1,14 @@
 - Número de avatares
 - Como serão liberadas as fases
+
+ - alertar sobre a poluição visual
+ - Avatares: quantidade, origem das imagens, forma de liberação...
+ - pontuação: o que e quanto dá de pontos...
+ - acertos/erros para progredir/regredir: 20 não é muito? Nos vídeos constam 10.
+ - Em relação aos vídeos, terão que ser refeitos caso interface mude.
+ - Funcionamento dos achievements/badges;
+ - de 10 para 20 planetas: terão de ser feitas novas imagens para os planetas e aliens.
+ - No nosso entendimento, cada planeta terá 3 níveis com 20 acertos para progredir, o que dá 60 acertos por planetas x 20 planetas: 1200 acertos todo o jogo (!?).
+ - liberação das fases: qual o critério para liberar cada fase?
+ - progressão: comportamento ao sucesso ou fracasso do nível, se manda para a próxima fase ou tela de seleção de níveis.
+ - 
