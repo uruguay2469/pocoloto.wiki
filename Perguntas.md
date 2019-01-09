@@ -1,3 +1,5 @@
+***Definir estrutura e sequência de telas.***
+
 - Número de avatares
 - Como serão liberadas as fases, progressão: comportamento ao sucesso ou fracasso do nível, se manda para a próxima fase ou tela de seleção de níveis.
 
