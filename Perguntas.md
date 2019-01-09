@@ -10,7 +10,8 @@
  - de 10 para 20 planetas: terão de ser feitas novas imagens para os planetas e aliens.
  - No nosso entendimento, cada planeta terá 3 níveis com 20 acertos para progredir, o que dá 60 acertos por planetas x 20 planetas: 1200 acertos todo o jogo (!?).
  - liberação das fases: qual o critério para liberar cada fase?
- - 
+ - distratores: onde ocorrerão, como funcionam, quantidade, critérios... o que significa "multiplo distraidor"?
+
  - 
 - Registrar comportamento: O que quer registrar? Deve ser acessível dentro do jogo ou somente fora? Quem deve ter acesso?
 - Badges: Serão compradas mesmo? Fazem alguma coisa?
