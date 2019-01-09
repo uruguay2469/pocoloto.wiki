@@ -26,5 +26,5 @@
 - Avatares: quantidade, origem das imagens, forma de liberação...
 - Em relação aos vídeos, terão que ser refeitos caso interface mude.
 - Registrar comportamento: O que quer registrar? Deve ser acessível dentro do jogo ou somente fora? Quem deve ter acesso?
-- O jogador poderá salvar o jogo e continuar depois?
+- O jogador poderá salvar o jogo e continuar depois ou save automático? Se automático, quando?
 - Limitar o tamanho do nome do jogador?
