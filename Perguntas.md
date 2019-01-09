@@ -13,7 +13,7 @@
 
 ## Gameplay:
 - Distratores: onde ocorrerão, como funcionam, quantidade, critérios... o que significa "multiplo distraidor"?
-- Funcionamento da "arma".
+- Funcionamento da "arma": especificar.
    - Se existir munição, o que consiste um "errou o tiro".
 
 ## Conquistas e medalhas:
