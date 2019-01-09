@@ -1,4 +1,4 @@
-###Definir estrutura e sequência de telas.###
+### Definir estrutura e sequência de telas.
 
 Níveis:
 - Como serão liberadas as fases?
@@ -13,7 +13,8 @@ Níveis:
 
 Gameplay:
 - Distratores: onde ocorrerão, como funcionam, quantidade, critérios... o que significa "multiplo distraidor"?
-- Funcionamento da "arma"
+- Funcionamento da "arma## "
+-
 
 Conquistas e medalhas:
 - Funcionamento dos achievements/badges;
