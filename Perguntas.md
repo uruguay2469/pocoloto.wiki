@@ -1,6 +1,6 @@
-### Definir estrutura e sequência de telas.
+# Definir estrutura e sequência de telas.
 
-Níveis:
+# Níveis:
 - Como serão liberadas as fases?
 - Progressão: Comportamento ao sucesso ou fracasso do nível, se manda para a próxima fase ou tela de seleção de níveis.
 - Pontuação: o que e quanto dá de pontos.
@@ -11,17 +11,17 @@ Níveis:
 - Cada planeta terá uma ou duas letras alvo para serem ensinadas, qual letra(s) em cada planeta? Não vai ficar muito repetitivo nas fases com poucas sílabas?
 - É possível rejogar um planeta específico? Como fica a questão de pontos, achievement e badges?
 
-Gameplay:
+# Gameplay:
 - Distratores: onde ocorrerão, como funcionam, quantidade, critérios... o que significa "multiplo distraidor"?
-- Funcionamento da "arma## "
--
+- Funcionamento da "arma".
+   - Se existir munição, o que consiste um "errou o tiro".
 
-Conquistas e medalhas:
-- Funcionamento dos achievements/badges;
+# Conquistas e medalhas:
+- Funcionamento dos achievements/badges.
 - Badges: Serão compradas mesmo? Fazem alguma coisa?
 - Achievements: Quais são? Quais requisitos para alcançar?
 
-Outros:
+# Outros:
 - Alertar sobre a poluição visual
 - Avatares: quantidade, origem das imagens, forma de liberação...
 - Em relação aos vídeos, terão que ser refeitos caso interface mude.
