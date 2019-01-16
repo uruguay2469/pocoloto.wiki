@@ -1,5 +1,8 @@
 ### Definir estrutura e sequência de telas.
 
+##Novas perguntas
+- Jogador pode deletar o save?
+
 ## Níveis:
 - Como serão liberadas as fases?
 - Progressão: Comportamento ao sucesso ou fracasso do nível, se manda para a próxima fase ou tela de seleção de níveis.
