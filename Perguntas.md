@@ -1,6 +1,6 @@
 ### Definir estrutura e sequência de telas.
 
-##Novas perguntas
+## Novas perguntas
 - Jogador pode deletar o save?
 
 ## Níveis:
