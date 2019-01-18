@@ -2,7 +2,8 @@
 
 ## Novas perguntas
 - Jogador pode deletar o save?
-- Voltar no mesmo ato ou no anterior?
+- Quando perder: voltar no mesmo ato ou no anterior?
+- É possível escolher o ato?
 
 ## Níveis:
 - Como serão liberadas as fases?
