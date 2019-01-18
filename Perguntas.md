@@ -2,6 +2,7 @@
 
 ## Novas perguntas
 - Jogador pode deletar o save?
+- Voltar no mesmo ato ou no anterior?
 
 ## Níveis:
 - Como serão liberadas as fases?
