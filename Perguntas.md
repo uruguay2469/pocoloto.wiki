@@ -4,6 +4,7 @@
 - Jogador pode deletar o save?
 - Quando perder: voltar no mesmo ato ou no anterior?
 - É possível escolher o ato?
+- Terceiro ato: Meteoros e posição das consoantes.
 
 ## Níveis:
 - Como serão liberadas as fases?
